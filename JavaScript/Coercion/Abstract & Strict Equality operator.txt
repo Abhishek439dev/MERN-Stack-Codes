@@ -1,0 +1,29 @@
+Abstract and Strict equality operators:
+
+Abstract equality or == operator: 
+This operator first checks the type of both the operands. If the type of operands is not same, coercion takes place where the operands are converted to similar types. 
+When the types are same for both operands, the strict or triple equality operator is called and the comparison is made on its rules basis. 
+
+* If one value is null and other is undefined, the result of abstract comparison will be true.
+Numeric value comparison is preferred.
+* When one operand is a string and other is a number, the string value is converted to number.
+* when one operand is a boolean and other is a number, the boolean will be converted to number.
+* when one operand is a string, number or symbol, and the other operand is an object. The object will undergo ToPrimitive abstract operation to convert to a primitive
+value.
+
+
+Strict equality or === operator:
+This operator checks the types of the operands, if they are not of same type it returns false. Coercion doesn't takes place here.
+If the operands are of same types, the comparison takes place as follows.
+For numbers:
+* if one of the operands is NaN, return false. Hence NaN is never equals to itself.
+* if one operand is +0 and other is -0 and vice versa, the result will be true.
+* if both the operands are same value, then return true.
+
+For string, boolean and symbol values, another abstract operation SameValueNonNumber (x, y) works for comparison:
+* For this operation, both the operands should be of same type and it should not be number because for number type above rules apply.
+* If one operand is undefined and other is null, the result will be false as strictly they are not same as types are not same.
+* If one operand is undefined or null, the result will be true considering the other operand is also of same type.
+* If both operands are a string, then if both of them have same letter at corresponding indices, then return true otherwise return false.
+* In boolean, if both are of same boolean type either both true or both false return true, otherwise return false.
+* In objects, the memory locations of the objects are compared. If the objects belong to the same memory location, return true otherwise false.
