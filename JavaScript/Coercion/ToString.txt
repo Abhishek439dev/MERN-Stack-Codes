@@ -1,0 +1,13 @@
+ToString is another abstract operation which converts a value to a string type. This operation does coercion on following basis.
+* undefined converts to "undefined".
+* null converts to "null".
+* string values are returned as it is.
+* for number values another operation NumberToString is called which performs following operations.
+  > if the number is NaN it returns "NaN".
+  > if number is +0 or -0 it converts to "0".
+  > if number is less than 0 a "-" (minus sign) concatenates with the number string.
+  > if number is ­­infinity(symbol) it will convert to "Infinity".
+
+* symbols could not be converted into strings so they will throw a TypeError exception.
+* if value is an object, it will be send to the ToPrimitive abstract operation, which will convert it into a primitive value. That primitive value will again
+undergo ToString operation to return the final value.
