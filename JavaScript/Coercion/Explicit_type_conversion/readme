@@ -1,0 +1,2 @@
+Explicit type conversion is the manual conversion of values from one type to another type.
+JavaScript provides pre-built functions for explicitly converting the type of values from one to another.
