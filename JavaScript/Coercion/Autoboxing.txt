@@ -1,0 +1,29 @@
+Boxing or Autoboxing is the process of automatically converting a primitive value into a temporary object type so that we can access properties and call methods
+on that primitive value.
+Primitive values don't have methods because they are not objects, but when we treat them like objects (using (.) dot notation or [] bracket notation) we can call 
+methods on the primitive values. This occurs because of an internal automatic process called Boxing or Autoboxing.
+
+It has three steps.
+i) It temporarily converts the primitive value into its corresponding object wrapper like new String() for string values, new Number() for number values etc.
+ii) Accessing the requested property or calling the method on that temporarily object.
+iii) Returns the result of the requested operation and immediately delete the wrapper object.
+
+Example:
+let str = "hello";
+console.log(str.toUpperCase());   //HELLO
+console.log(str[1]);              // e
+console.log(str["length"]);       // 5
+
+In this example, the primitive string value str does not have methods but we can still call some methods on it using the dot or bracket notation. During this process,
+Autoboxing takes place.
+Let's understand it for the first method.
+
+i) Creates a temporary wrapper object of the primitive value. 
+  let temp = new String("hello");
+
+ii) Calling the method or property using dot or [] notation.
+  let result = temp.toUpperCase();
+
+iii) Return the result and delete the temporary wrapper object temp.
+  Output: HELLO
+
