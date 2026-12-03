@@ -1,0 +1,15 @@
+The nature of JavaScript is neither compiled nor a purely interpreted language. In a purely compiled language like C or C++ the whole program is first read by the 
+compiler to find any errors or mistakes and converted into machine code, then it is executed line by line.
+In interpreted languages like python, Bash the code is translated into machine code along with the line by line execution at the time of execution of program.
+
+In JavaScript, the code execution occurs in two phases. i) parsing phase ii) execution phase
+
+i) Parsing phase: In this phase, the scope manager goes line by line throughout the code and assigns scopes to all the formally declared entities. Formally declared
+entities are the ones which are declared using var, let, const and function keywords. 
+The items declared under a function receive function level scope and they must be declared using var.
+The items declared under a block receive block level scope and they should be declared using let or const.
+The items which have global scope are not present under any other block of code. 
+
+ii) Execution phase: In this phase, the interpreter interprets the code assigning values to the variables, calling functions returning something etc. This is the phase
+where actual code execution occurs line by line. 
+
