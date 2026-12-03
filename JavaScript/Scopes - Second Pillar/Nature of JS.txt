@@ -10,6 +10,5 @@ The items declared under a function receive function level scope and they must b
 The items declared under a block receive block level scope and they should be declared using let or const.
 The items which have global scope are not present under any other block of code. 
 
-ii) Execution phase: In this phase, the interpreter interprets the code assigning values to the variables, calling functions returning something etc. This is the phase
-where actual code execution occurs line by line. 
-
+ii) Execution phase: This is the runtime phase or the phase when program runs. In this phase, the interpreter interprets the code assigning values to the variables,
+calling functions returning something etc. This is the phase where actual code execution occurs line by line. 
