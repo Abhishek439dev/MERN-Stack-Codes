@@ -1,0 +1,22 @@
+Scopes in JavaScript refers to the visibility of a formally declared entity like a variable or function in the code. This visibility can be of three types.
+i) Global  ii) Function  iii) Block
+
+A globally scoped entity is the one which is not declared under a block or pair of curley braces and it can be accessed anywhere throughout the code. 
+A function scoped entity is the one which is declared under a function and it can be accessed only under that function where it is declared.
+A block level scoped entity can be accessed only under a block (under a pair of curley braces).
+
+The keywords which are used to declare the variables play an important role in defining the scope of the variables.
+The var keyword is used to declare global and function scoped variables. A variable declared using var keyword under a block (under curley braces) will be treated as
+globally scope. The let and const keywods are used to declare block level variables.
+
+The functions are globally scoped but nested functions are not globally scoped.
+Example:
+
+function fun(){
+  console.log("function fun has global scope");
+  function fun2(){
+    console.log("function fun2 has function scope");
+    }
+}
+
+The scoped of all the entities in the code are determined in the parsing phase (first phase) of the code.
