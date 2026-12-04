@@ -1,15 +1,20 @@
-When a variable is declared without using formal declaration keywords like var, let or const. Such variables are not assigned with a scope in the scope resolution
+When a variable is declared without using formal declaration keywords like var, let or const. Such variables are not assigned with a scope while scope resolution
 during the parsing phase. 
 During the execution phase, when these variables are accessed, they are not present in the scope of the block where they were declared. The scope manager moves one 
-level out to check if this variable belongs to the outer scope until the global scope.
+level out to check if this variable belongs to the outer scopes until the global scope is reached.
 But as these variables were declared without formal declaration they were not assigned a scope in the parsing phase and they don't belong to any of the scope in the 
 program.
-Finally these variables are assigned with Global scope means they become a global variable.
+Finally, the JavaScript creates a property with the variable name on the global object and assigns its value to that property. 
+global.(variable_name) = "variable_value"
+These variables are assigned with Global scope means they become a global variable.
 
 This occurs because, JavaScript in its normal mode allows the creation of such a variable (Without formal declaration).
 The disadvantage of this is no matter how deeply such a variable is indended or declared in the code blocks, it will become a global variable and can be accessed 
 anywhere in the program.
 
 These variables who automatically become a global variable when declared without formal declaration are called Auto-Globals.
-
 To avoid this automatic process of creation of Auto-globals, we can use the 'strict-mode' of JavaScript.
+
+Normally the scope resolution of variables and functions in a JavaScript program takes place in the parsing phase, but for the variables which are not declared using
+var, let or const, their scope resolution takes place in the execution phase. Once, the interpretter encounters a variable without formal declaration, it makes it 
+a global variable.
