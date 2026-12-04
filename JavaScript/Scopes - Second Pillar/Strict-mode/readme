@@ -1,0 +1,24 @@
+Strict-mode in JavaScript is a restrictive mode where a number of javascript features as present in the non-strict or sloppy mode are not present. 
+The features of strict mode are,
+i) It eliminates the silent errors of normal mode by actually throwing the errors.
+ii) The strict mode fixes the mistakes which prevent the javaScript engine to perform optimizations. Hence, the code in strict-mode can run faster than the code in
+normal-mode.
+iii) A number of features which are present in the latest released versions of ECMAScript are not present in the strict-mode. Only the highly stable features are 
+included in the strict-mode.
+
+Benefits of strict-mode.
+i) It prevents the creation of auto-global variables as it does not allow the creation of a variable without formal declaration (var, let or const). It throws error
+if we declare a variable without var, let or const preventing it from becoming a global variable accidently. We have to use formal declaration to declare variables in
+strict mode.
+Ex: function study(){
+      subject = "JS";
+  }
+It will throw error.
+
+ii) It is impossible to mistakenly create global variables in strict-mode. In sloppy mode, if we mistyped a variable name it will create a new global variable which 
+can lead to unexplained and undesired behaviour of the code. In strict mode, if we mistyped a variable an error will be thrown.
+Ex: var Teacher;
+    Teavher = "Abhishek";
+
+We declared a variable Teacher and initialized it later but while initializing, we mistyped the spelling of Teacher to Teavher which will create a new global variable
+in normal mode while in the strict-mode an error will be thrown preventing this mistake.
