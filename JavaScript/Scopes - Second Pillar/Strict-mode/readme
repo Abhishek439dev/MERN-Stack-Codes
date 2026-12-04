@@ -1,5 +1,5 @@
 Strict-mode in JavaScript is a restrictive mode where a number of javascript features as present in the non-strict or sloppy mode are not present. 
-To use strict-mode we need to add a small statement "use-strict"; in the code.
+To use strict-mode we need to add a small statement "use strict"; in the code.
 To make the whole code in strict-mode we have to add this statement at the top of the code and if want to create a specific code block as strict we need to put the
 statement under that block.
 
