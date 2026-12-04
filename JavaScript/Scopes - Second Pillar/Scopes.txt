@@ -6,8 +6,10 @@ A function scoped entity is the one which is declared under a function and it ca
 A block level scoped entity can be accessed only under a block (under a pair of curley braces).
 
 The keywords which are used to declare the variables play an important role in defining the scope of the variables.
-The var keyword is used to declare global and function scoped variables. A variable declared using var keyword under a block (under curley braces) will be treated as
-globally scope. The let and const keywods are used to declare block level variables.
+The var keyword is used to declare global and function scoped variables. A variable declared using var keyword under a block (under curley braces) like a loop or 
+conditional statement will not remain under that block it will move out from that scope, if this block is inside a function the var will occupy that function scope.
+If there is not function outside of that block it will occupy Global scope as these two are the only scopes supported by var.
+The let and const keywods are used to declare block level variables.
 
 The functions are globally scoped but nested functions are not globally scoped.
 Example:
@@ -15,8 +17,8 @@ Example:
 function fun(){
   console.log("function fun has global scope");
   function fun2(){
-    console.log("function fun2 has function scope");
+    console.log("function fun2 has function scope of fun");
     }
 }
 
-The scoped of all the entities in the code are determined in the parsing phase (first phase) of the code.
+The scoped of all the entities in the code are determined in the parsing phase (first phase) when program runs.
