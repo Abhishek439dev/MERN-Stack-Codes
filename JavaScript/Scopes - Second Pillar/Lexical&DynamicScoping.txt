@@ -1,0 +1,42 @@
+Scoping is of two types. 
+Lexical and Dynamic 
+JavaScript does Lexical Scoping. 
+
+In lexical or static scoping, the variable value is resolved according to the scope of variable. The value resolution occurs within the scope of variable. A global 
+variable can be accessed under a block. But a block level variable can't modify the value of a variable of same name under another block. Each variable in a block 
+resolves its value by looking first within its block, and if it is not present in its own block, it will look in outer scope until the global scope, but it can't 
+resolve its value from a variable under another block.
+
+Example:
+
+var teacher = "Sanket";                //variable creates with global scope
+function ask(question){                // 2. ask function executes. question parameter assigned to "why" string.
+  console.log(teacher, question);      // question variable value is already resolved under the scope of ask() function to "why" and for teacher variable the scope manager
+}                                      // looks first within the function scope but its not declared here then it moves out to check it in global scope and founds value "Sanket".
+
+function fun(){                        // 1. fun function executes
+  let teacher = "pulkit";              //variable creates with block scope
+  ask("why");                          //calling ask function and passing a string value.
+}
+
+fun();                                //calling fun()
+
+OUTPUT: Sanket why
+
+In dynamic scoping, the variable value changes as the program executes. It does not care about blocks and their scopes. It cares about the runtime execution order
+of the program. If we declare a variable two times with the same name. The final value of the variable will be the one which is declared and executed later in the 
+program. It occurs in Bash and many Unix shells.
+
+Example: 
+var teacher = "Sanket";                //1. The variable teacher initializes to "Sanket"
+function ask(question){                //  ask function executes. question parameter assigned to "why" string.
+  console.log(teacher, question);      // question variable value is resolved to "why" and teacher variable value resolves to "pulkit" as this was the last value set to teacher variable.
+}
+function fun(){
+  let teacher = "pulkit";              //2. In this line the teacher variable initializes to "pulkit"
+  ask("why");                          //3. Calling the ask() function and passing a string value.
+}
+
+fun();                                 //calling fun()
+
+OUTPUT:  pulkit why
