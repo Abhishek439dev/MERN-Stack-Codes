@@ -1,4 +1,7 @@
-//In this program, we have used strict mode in specific parts not the complete program.
+/*
+Strict mode is of two types, we can use strict mode in complete program or in specific parts of program.
+In this program, we have used strict mode in specific parts not the complete program.
+*/
 
 //This function is in non-strict or sloppy mode.
 function SloppyFun(){
