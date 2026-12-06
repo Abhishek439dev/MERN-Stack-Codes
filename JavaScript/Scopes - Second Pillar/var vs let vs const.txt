@@ -1,0 +1,49 @@
+var, let and const keywords are used to declare variables. They differ in their scope, redeclaration.
+
+i) SCOPE:  
+var -> variables declared with var keyword get either function or global scope. If we declare a variable using var in a block other than a function like a while,
+       for loop or any normal curly brace block, that variable will escape that block and will be accessible outside it. 
+
+let and const -> variables declared with let or const keyword get either block or global scope. A variable declared using let or const inside a block (any block 
+       having curly braces) will remain inside that block and will not be accessible outside it. 
+         
+
+ii)Redeclaration:
+var -> variables declared with var can be redeclared to different values without any error. It will override the previous value of var.
+         Ex: var a = 10;
+             var a = 20;     //allowed
+             console.log(a); //output : 20
+
+let -> variables declared with let cannot be redeclared to new value. It will give error. It can be reinitialize to a new value but redeclaration is not allowed.
+          Ex: let a = 10;
+              a = 20;  //allowed
+              let a = 30; //not allowed
+              console.log(a); 
+
+const -> variables declared with const remain constant for the entire program. They cannot be redeclared or reinitialize. It will give error.
+           Ex: const a = 10;
+               const a = 20; //not allowed
+               a = 30; //not allowed
+               console.log(a); 
+
+NOTE: arrays or objects declared and initialized using const keyword are mutable. We can add, delete or modify the elements of an array or an object declared with
+      const. But we cannot completely redeclare the array or object to a new array or object.
+
+Example: 
+const x = [2, 3, "hello", 12.4, true];
+x[2] = "Hii";
+console.log(x); // [ 2, 3, 'Hii', 12.4, true ]
+
+const x = [3, true, "new" false];  //not allowed.
+
+  
+iii) TDZ: Temporal Dead Zone
+var -> TDZ is not present in case of variables declared with var because these variables are hoisted to the top of their block and assigned with 'undefined' value.
+        so, when we try to access this variable it will not give error it will give 'undefined'.
+
+let and const -> TDZ is present in case of variable declared with let or const. These variables are accessible only after the line of their declaration as these
+        variables are also hoisted to the top of their block but they remain uninitialized until their actual declaration line executes. Thus, accessing them before
+        their declaration gives error.
+
+    
+    
