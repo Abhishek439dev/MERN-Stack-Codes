@@ -1,0 +1,21 @@
+A Higher Order Function (HOF) is a function which can accepts another function as argument or return a function.
+Example:
+
+//HOF is a higher order function because it is take fArr function as argument
+function HOF(x, fArr){
+  console.log(x);
+
+  fArr();
+}
+
+//Calling the HOF function along with passing its arguments, one of which is a function. 
+HOF("Hello", function exec(){
+  console.log("This is a functional argument passed to a higher order function HOF");
+});
+
+
+/*
+Output:
+Hello
+This is a functional argument passed to a higher order function HOF
+*/
