@@ -1,0 +1,1 @@
+Callbacks are the functions which are passed to higher order functions as arguments.
