@@ -1,1 +1,10 @@
 Callbacks are the functions which are passed to higher order functions as arguments.
+
+EX: 
+setTimeout(function exec(){
+  console.log("I am executed after sometime")
+}, 5000);
+
+setTimeout() is a higher order function which takes a function and executes it after the specified time. The function argument passed to the setTimeout() is 
+a callback.
+Here the function exec() will execute after a delay of 5000ms or 5sec.
