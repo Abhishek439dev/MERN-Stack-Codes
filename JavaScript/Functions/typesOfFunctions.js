@@ -56,3 +56,4 @@ ii) Recursions: In case of recursions, we have to call a function with a differe
 call the function multiple times and for that the function should have a name, hence anonymous functions could not be used in recursion.
 iii) console.trace : this is a built-in function used to print the call stack trace of all the functions being called. The named functions are properly mentioned 
 while the anonymous ones being not having a name are hard to trace and understand their functioning.
+*/
