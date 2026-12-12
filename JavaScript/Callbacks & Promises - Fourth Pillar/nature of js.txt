@@ -1,3 +1,7 @@
+Single threaded:
+JavaScript is a single threaded language which means, it has one main execution thread or call stack so it runs one code at a time in a sequence. Unlike multithreaded
+languages like java which can create a new thread to execute another task in parallel, javascript executes the functions in a sequence-wise manner. 
+
 Sync nature:
 JavaScript is synchronous in nature which means it will execute the code line by line and wait for the code to finish if a block of code is taking time to execute.
 This makes the javascript code blocking but this nature of javaScript is only limitied for the native javascript code i.e. the code which is present in the ECMAScript
