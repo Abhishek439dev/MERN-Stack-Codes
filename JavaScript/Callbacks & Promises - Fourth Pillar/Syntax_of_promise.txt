@@ -1,0 +1,26 @@
+The syntax of promise is,
+
+new Promise (f);
+
+here, the 'new' keyword is used to create a new promise object. 
+Promise is the constructor.
+It takes a callback function which has two parameters, resolve and reject (names can be different) which are also functions.
+
+Syntax with the callback defined,
+
+new Promise (function exec(resolve, reject){
+    //some time consuming task.
+});
+
+  OR
+//with anonymous callback function.
+
+new Promise( (resolve, reject) => {
+    //some time consuming task.
+});
+
+
+The parameters of the callback serve an important purpose. They can alter the 'state' of the promise. If at any time under the callback, we called the resolve function
+the state of the promise will change to 'fulfilled' and if we called the reject function, the state will change to 'reject'.
+The parameters of the callback are internally coded such that the first parameter will lead to fulfilled state and the second parameter will lead to rejected state,
+so we can name them anything but for our convenience and understanding, resolve and reject is a good naming convection.
