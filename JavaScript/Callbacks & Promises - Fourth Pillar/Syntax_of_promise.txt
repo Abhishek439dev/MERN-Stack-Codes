@@ -24,3 +24,7 @@ The parameters of the callback serve an important purpose. They can alter the 's
 the state of the promise will change to 'fulfilled' and if we called the reject function, the state will change to 'reject'.
 The parameters of the callback are internally coded such that the first parameter will lead to fulfilled state and the second parameter will lead to rejected state,
 so we can name them anything but for our convenience and understanding, resolve and reject is a good naming convection.
+
+The promise object also has a 'value' property which remains set to 'undefined' when the promise is in the pending state. 
+When we call any of the parameter functions (resolve or reject) and pass a value while calling it, the value sets to the passed value.
+The value can be a string, boolean, number, undefined, null or even another promise.
