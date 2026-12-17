@@ -34,8 +34,16 @@ The program execution starts but for the first 10-15 seconds, nothing prints in 
 lines from execution.
 (Then after this time passes, a random number is generated and evaluated for even or odd).
 IF An EVEN NUMBER GENERATES: THE RESOLVE() FUNCTION INVOKES AND THE OUTPUT IS
-Promise { num }
+Promise {<fulfilled>: 6}
+[[Prototype]]: Promise
+[[PromiseState]]: "fulfilled"
+[[PromiseResult]]:6
 
 IF An ODD NUMBER GENERATES: THE REJECT() FUNCTION INVOKES AND THE OUTPUT IS
-Promise { <rejected> num }
+Promise {<rejected>: 7}
+[[Prototype]]: Promise
+[[PromiseState]]: "rejected"
+[[PromiseResult]]: 7
+
+Note: The output is in expanded form as per the browser's console. 
 */
