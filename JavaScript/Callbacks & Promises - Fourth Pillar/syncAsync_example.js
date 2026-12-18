@@ -16,7 +16,7 @@ function timeTakingFuncByLoop(){
 //wait for this function to execute, it will move to the next line while the timer for this function begans in the runtime. 
 function timeTakingRuntimeFunction(){
     console.log("Timer started");  // 4 - This line executes at fourth number when this function is invoked.
-    //This function will be sent to the Runtime where the 5000ms timer will start, while the next line code execution begans. After timer completion this functionw will wait in event-queue until event-loop finds call-stack empty and no other global code to execute.
+    //This function will be sent to the Runtime where the 5000ms timer will start, while the next line code execution begans. After timer completion this function will wait in callback-queue until event-loop finds call-stack empty and no other global code to execute.
     setTimeout(function exec(){
         console.log("Timer ended and I got printed");  //8 -This will printed at last (even when its timer completes before) after the call-stack is empty from global functions and all global code will have been executed.
     }, 5000);
