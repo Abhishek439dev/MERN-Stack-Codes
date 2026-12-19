@@ -1,0 +1,17 @@
+micro-task queue is another type of queue like the callback queue which is responsible for retaining the functions.
+This queue stores the functions which are supposed to be executed when the promise state changes from pending to fulfilled or rejected. 
+The event-loop checks if the call-stack is empty and global code is finished or not before executing these functions one by one.
+
+The steps involved in micro-task queue functions execution are as follows:
+
+i) First a promise is created with an executor function which has two parameters, resolve and reject. We can call these functions to change the promise state from pending
+to fulfilled or rejected.
+ii) .then function is defined which has two functions for each of the state of the promise. It registers these functions in the onFulfillment and onRejection array keys
+of the promise object. There can be multiple .then functions each defining a different set of functions for each states of the promise.
+iii) When the promise is returned and its state changes from pending to fulfilled or rejected, the functions stores in the array key of that state in the promise object
+are passed to the micro-task queue. In the micro-task queue these functions wait until the event-loop checks if there's any other function left in call-stack or any
+global code is left to execute. 
+If there's nothing left to execute, these functions move from micro-task queue to the call-stack and execute one by one(if more than one).
+
+Note: If at anytime, there are functions in the callback queue(like setTimeout) and in the micro-task queue as well. The event-loop will give preference to the 
+micro-task queue functions and they will execute before the callback queue functions. 
