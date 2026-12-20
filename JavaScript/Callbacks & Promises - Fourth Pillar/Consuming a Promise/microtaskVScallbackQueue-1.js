@@ -7,7 +7,7 @@ Both the queues retains the functions until the event-loop fnds the callstack em
 function like setTimeout(), as a result the state of the promise will change to resolve immediately.
 As soon as the function resolve() is called the functions registered by the .then function in the promise object array onFulfillment, moves to the microtask queue and
 get ready to execute.*/
-function PromiseWithAsync(){
+function PromiseWithoutCode(){
     return new Promise(function executor(resolve, reject){
         resolve("Its done bro");
     });
@@ -19,7 +19,7 @@ setTimeout(function exec(){
 },10000);
 
 //calling the function and storing the returned promise object in a variable.
-const pObject = PromiseWithAsync();
+const pObject = PromiseWithoutCode();
 
 //registering the handler functions for each state of the promise using .then function.
 pObject.then(
