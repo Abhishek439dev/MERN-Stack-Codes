@@ -13,7 +13,7 @@ function PromiseWithoutCode(){
     });
 }
 
-//this ia a runtime function. So a timer of 1 sec will start in the runtime and after that time this function will move to the callback queue.
+//this ia a runtime function. So a timer of 10 sec will start in the runtime and after that time this function will move to the callback queue.
 setTimeout(function exec(){
     console.log("Timer done");
 },10000);
