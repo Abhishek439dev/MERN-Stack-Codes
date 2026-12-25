@@ -1,3 +1,4 @@
+//In this program, I have wrote the same logic using Promises instead of Callbacks. This code is much cleaner and understandable as compared to the one with callbacks.
 function Download(url){
     return new Promise(function executor(resolve, reject){
         console.log("Starting downloading from url", url);
