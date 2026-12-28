@@ -1,0 +1,5 @@
+Object Oriented Programming (OOPs) is a way of structuring code using Classes and objects. OOPs is used to enhance modularity, readability and segregation of the code.
+Classes act as a blueprint of the real world entities. It defines what should be the values or data an object should have and what are the functions it can perform.
+The object is an instance of the class which is is similar to the class but has its own values and functions.
+The variables declared inside a class are the values or properties or data of an object. They are also called as Data members.
+The functions declared in a class are the behaviour of the object. They are also called as Member functions.
