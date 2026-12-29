@@ -1,3 +1,4 @@
+//In this program, I have demonstrated how the 'this' keyword resolves itself lexically when it is present in an arrow function.
 const Products = {
     name: "iphone",
     price: 100000,
@@ -8,13 +9,22 @@ const Products = {
             name: "Macbook Pro",
             price: 124000,
             color: "grey",
+            /*this is the arrow function present inside the macbook object. the 'this' keyword inside this function will not be resolved by the macbook object because of arrow function.
+            the scope manager will move one scope out to find a normal function and It will find the function() under display key. The 'this' will start pointing to the object
+            which contains this normal function i.e. the Products object.*/
             buy: () => {
-                return this.name+" added to the cart";
+                return this.name+" added to the cart";  //this.name will resolve to Products.name = iphone
             }
         };
-        return macbook.buy();
+        return macbook.buy();  //calling the buy arrow function under the macbook object and returning it.
     }
 
 };
 
-console.log(Products.display());
+/*calling the display function of Products object. When it is called, the object macbook is created along with the buy key and its arrow function. In the last line of display
+function we returned the arrow function of macbook object. */
+console.log(Products.display());  
+
+/*Output
+iphone added to the cart
+*/
