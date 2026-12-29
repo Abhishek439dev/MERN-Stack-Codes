@@ -1,0 +1,3 @@
+* the 'this' keyword in javascript points to the calling site or context. In java or c++, the 'this' keyword points to the current object 
+* but here In JavaScript, the 'this' keyword refers to the object that is currently executing a function. Unlike standard variables, its value 
+* is not fixed; it is determined dynamically at runtime based on how and where a function is called.
