@@ -10,13 +10,13 @@ const Products = {
             price: 124000,
             color: "grey",
             /*this is the arrow function present inside the macbook object. the 'this' keyword inside this function will not be resolved by the macbook object because of arrow function.
-            the scope manager will move one scope out to find a normal function and It will find the function() under display key. The 'this' will start pointing to the object
-            which contains this normal function i.e. the Products object.*/
+            It would resolve to this macbook object if it was a normal function. So, the scope manager will move one scope out to find a normal function and It will find the function() 
+            with display key under Products object. The 'this' will start pointing to the object which contains this normal function i.e. the Products object.*/
             buy: () => {
                 return this.name+" added to the cart";  //this.name will resolve to Products.name = iphone
             }
         };
-        return macbook.buy();  //calling the buy arrow function under the macbook object and returning it.
+        return macbook.buy();  //calling the arrow function using its key 'buy' under the macbook object and returning it.
     }
 
 };
