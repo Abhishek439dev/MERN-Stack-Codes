@@ -1,7 +1,7 @@
 /*the 'this' keyword refers to the object which contains and executes the function but in case of the arrow functions, they don't have their own 'this'. So a 'this' keyword
-within an arrow function is resolved lexically which means the scope manager moves one scope out to look for a normal function (non-arrow). If there is an object present
-where that normal function is found, 'this' will point to that object otherwise it will move one more scope out until it reaches the global scope. In the global scope, there
-is a global object, 'this' will point to that object if no normal function or object is found under the lower scopes. 
+within an arrow function is resolved lexically which means the scope manager moves one scope out to look for a normal function (non-arrow). It will start pointing to the 
+object uder which this normal function is declared otherwise it will move one more scope out until it reaches the global scope. In the global scope, there is a global object, 
+'this' will point to that object if no normal function is found under the lower scopes. 
 This global object is empty in Node and different runtimes have different global objects like a windows object in Browser*/
 
 const iphone = {
