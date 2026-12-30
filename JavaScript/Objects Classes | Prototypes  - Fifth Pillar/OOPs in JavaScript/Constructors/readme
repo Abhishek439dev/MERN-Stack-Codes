@@ -1,0 +1,19 @@
+Constructors are the functions in JavaScript which are used to initialize an object or instance of a class.
+To create an object evey class should have a constructor so that that object can be initialized(variables of the object can be initialized).
+If we don't create a constructor by ourself, JavaScript will create one by itslef which is called as the default constructor, that's why we don't get an error when
+we create a new object of a class without defining a constructor.
+
+class Animals{
+  name;
+  sound;
+  weight;
+  legs;
+
+}
+
+const dog = new Animals();  //this line will not give us error because a default constructor has been created by the Javascript engine.
+
+the default constructor is an empty object.
+constructor() {}
+
+henece, it doesb't initialize any of the variables and the values of variables remain undefined.
