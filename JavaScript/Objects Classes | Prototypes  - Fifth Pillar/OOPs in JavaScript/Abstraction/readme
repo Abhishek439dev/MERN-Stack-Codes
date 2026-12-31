@@ -1,0 +1,3 @@
+Abstraction is the programming practice of hiding the complex logic or implementation details and showing only what is necessary and simple to understand by the users. 
+For example: In an application, we are allowed to see the functionalities, services which are offered by it but how it is doing all this work internally are not shown to us.
+It requires the use of private access modifiers, getter and setter functions.
