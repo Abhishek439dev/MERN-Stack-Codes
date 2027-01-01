@@ -1,0 +1,8 @@
+In JavaScript, Prototype is the built-in mechanism through which objects inherits properties and methods from one another. 
+Prototype is an internal object attached to every object and constructor function or class that enables inheitance and allows instances to share properties and methods.
+Instead of copying methods and properties in every object instance (which wastes memory) JavaScript links objects together through a Prototype chain.
+
+How Prototype chain works ?
+1) when we try to access a prperty or call a method on an object, it first looks to see if the property is present directly in the specific object.
+2) If that property is not present in that object, it checks the object's internal prototype and if its not found there as well, it checks that that prototype's prototype.
+3) The chain finally reaches Object.prototype and its prototype is null, which stops the search and returns 'undefined' if nothing was found.
