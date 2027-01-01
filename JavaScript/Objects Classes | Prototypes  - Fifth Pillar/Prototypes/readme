@@ -1,3 +1,7 @@
+In traditional OOPs, the object insatances are based upon the classes. After creation of an object of the class, if we make any change in the class the object will not show
+that change. While in javaScript, the object instances are linked to the classes such that if we make any change in the class or constructor-function after creating an object 
+of the class, the object will not show that property.
+
 In JavaScript, Prototype is the built-in mechanism through which objects inherits properties and methods from one another. 
 Prototype is an internal object attached to every object and constructor function or class that enables inheitance and allows instances to share properties and methods.
 Instead of copying methods and properties in every object instance (which wastes memory) JavaScript links objects together through a Prototype chain.
